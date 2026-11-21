@@ -1,35 +1,62 @@
-
 const botaoTema = document.getElementById("botao-tema");
 
-botaoTema.onclick = function() {
+// Recupera a preferência salva
+const temaSalvo = localStorage.getItem("tema");
+
+if (temaSalvo === "escuro") {
+    document.body.classList.add("escuro");
+}
+
+// Atualiza o texto do botão
+function atualizarBotaoTema() {
+    const modoEscuro = document.body.classList.contains("escuro");
+
+    botaoTema.textContent = modoEscuro
+        ? "Modo claro"
+        : "Modo escuro";
+}
+
+atualizarBotaoTema();
+
+// Alterna e salva o tema
+botaoTema.addEventListener("click", function() {
     document.body.classList.toggle("escuro");
 
-    if (document.body.classList.contains("escuro")) {
-        botaoTema.textContent = "Modo claro";
-    } else {
-        botaoTema.textContent = "Modo escuro";
-    }
-};
+    const modoEscuro = document.body.classList.contains("escuro");
+
+    localStorage.setItem("tema", modoEscuro ? "escuro" : "claro");
+
+    atualizarBotaoTema();
+});
 
 
-// Encontra o botão de aumentar fonte
 const botaoFonte = document.getElementById("aumentar-fonte");
 
-// Executa quando o usuário clica
-botaoFonte.addEventListener("click", function() {
+// Recupera a preferência salva
+const fonteSalva = localStorage.getItem("fonte-grande");
 
-    // Adiciona ou remove a classe no HTML
+if (fonteSalva === "sim") {
+    document.documentElement.classList.add("fonte-grande");
+}
+
+function atualizarBotaoFonte() {
+    const fonteGrande = document.documentElement.classList.contains("fonte-grande");
+
+    botaoFonte.textContent = fonteGrande ? "A-" : "A+";
+    botaoFonte.setAttribute("aria-pressed", String(fonteGrande));
+}
+
+atualizarBotaoFonte();
+
+botaoFonte.addEventListener("click", function() {
     document.documentElement.classList.toggle("fonte-grande");
 
-    // Verifica se a fonte está aumentada
-    if (document.documentElement.classList.contains("fonte-grande")) {
-        botaoFonte.textContent = "Tamanho normal";
-        botaoFonte.setAttribute("aria-pressed", "true");
-    } else {
-        botaoFonte.textContent = "Aumentar fonte";
-        botaoFonte.setAttribute("aria-pressed", "false");
-    }
+    const fonteGrande = document.documentElement.classList.contains("fonte-grande");
 
+    localStorage.setItem("fonte-grande", fonteGrande ? "sim" : "nao");
+
+    atualizarBotaoFonte();
 });
+
 
 

@@ -1,0 +1,101 @@
+
+/* Paleta do Por Trás da Faixa */
+:root {
+    --creme: #F2EBDD;
+    --carvao: #171717;
+    --terracota: #B94730;
+    --cinza-escuro: #242321;
+}
+/* Estilo inicial */
+body {
+    background-color: var(--creme);
+    color: var(--carvao);
+    font-size: 1rem;
+    min-height: 100vh;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+}
+
+/* Botão de tema */
+.botao-tema {
+    background-color: var(--terracota);
+    color: #FFFFFF;
+    padding: 0.5rem 1rem;
+}
+
+.botao-tema:hover {
+    background-color: #963A27;
+    color: #FFFFFF;
+}
+
+/* Tema escuro */
+body.escuro {
+    background-color: var(--carvao);
+    color: var(--creme);
+}
+
+body.escuro .formulario-login {
+    background-color: var(--cinza-escuro);
+    color: var(--creme);
+    border-color: #888888;
+}
+
+body.escuro .form-control {
+    background-color: #171717;
+    color: #F2EBDD;
+    border-color: #AAAAAA;
+}
+
+body.escuro .form-control:focus {
+    background-color: #171717;
+    color: #F2EBDD;
+}
+
+body.escuro .form-label {
+    color: var(--creme);
+}
+
+body.escuro .formulario-login p {
+    color: var(--creme);
+}
+
+/* Melhor contraste do botão de mostrar senha */
+.formulario-login .btn-link {
+    color: #963A27;
+}
+
+body.escuro .formulario-login .btn-link {
+    color: #F2EBDD;
+}
+
+/* Tamanho padrão */
+html {
+    font-size: 100%;
+}
+
+/* Fonte ampliada */
+html.fonte-grande {
+    font-size: 125%;
+}
+
+/* Botão de acessibilidade */
+.botao-fonte {
+    background-color: var(--terracota);
+    color: #FFFFFF;
+    padding: 0.5rem 1rem;
+    font-weight: bold;
+}
+
+.botao-fonte:hover {
+    background-color: #963A27;
+    color: #FFFFFF;
+}
+
+.botao-fonte:focus-visible {
+    outline: 3px solid var(--terracota);
+    outline-offset: 3px;
+}
+
