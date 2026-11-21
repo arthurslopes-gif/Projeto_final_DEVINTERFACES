@@ -1,0 +1,155 @@
+
+/* Cabeçalho */
+.cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem 2rem;
+    background-color: #242321;
+}
+
+/* Logo */
+.logo {
+    color: #F2EBDD;
+    font-size: 1.75rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Links da navegação */
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.navbar a {
+    color: #F2EBDD;
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* Botões de acessibilidade */
+.acessibilidade {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+/* Destaque para navegação por teclado */
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #D3AD68;
+    outline-offset: 3px;
+}
+
+/* Tema claro (padrão) */
+body {
+    background-color: #F2EBDD;
+    color: #171717;
+}
+
+/* Tema escuro */
+body.escuro {
+    background-color: #171717;
+    color: #F2EBDD;
+}
+
+/* Conteúdo principal */
+main {
+    background-color: transparent;
+    color: inherit;
+}
+
+/* Adaptação para celular */
+@media (max-width: 768px) {
+    .cabecalho {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem;
+    }
+
+    .navbar {
+        gap: 1rem;
+    }
+}
+
+/* Cabeçalho no tema claro */
+.cabecalho {
+    background-color: #F2EBDD;
+}
+
+/* Cabeçalho no tema escuro */
+body.escuro .cabecalho {
+    background-color: #242321;
+}
+
+/* Logo e links no tema claro */
+.logo,
+.navbar a {
+    color: #171717;
+}
+
+/* Logo e links no tema escuro */
+body.escuro .logo,
+body.escuro .navbar a {
+    color: #F2EBDD;
+}
+
+#botao-tema,
+#aumentar-fonte {
+    background-color: #B94730;
+    color: #FFFFFF;
+    font-size: 1rem;
+    padding: 0.625em 0.9375em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Título principal */
+h1 {
+    font-family: Georgia, serif;
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-align: center;
+    margin: 2rem 0 1rem;
+    line-height: 1.2;
+}
+
+/* Títulos das seções */
+h2 {
+    font-family: Georgia, serif;
+    font-size: 1.75rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    padding-left: 0.75rem;
+    border-left: 4px solid #B94730;
+    line-height: 1.3;
+}
+
+/* Espaçamento do conteúdo */
+main {
+    padding: 2rem;
+}
+
+main section {
+    margin-bottom: 3rem;
+}
+
+.subtitulo {
+    font-size: 1.125rem;
+    text-align: center;
+    line-height: 1.6;
+    max-width: 40rem;
+    margin: 0 auto 3rem;
+}
+
+
+
