@@ -1,0 +1,26 @@
+html {
+    font-size: 100%;
+}
+
+html.fonte-grande {
+    font-size: 130%;
+}
+
+:focus-visible {
+    outline: 3px solid #2878C8;
+    outline-offset: 4px;
+}
+
+body.escuro :focus-visible {
+    outline-color: #D3AD68;
+}
+
+.botao-fonte {
+    background-color: #B94730;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    cursor: pointer;
+}

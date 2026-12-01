@@ -6,7 +6,7 @@ Site demonstrativo sobre histórias e curiosidades musicais, feito em HTML, CSS 
 Abra `index.html` em um navegador. Clique em `Login` para acessar a tela demonstrativa.
 
 ## Funcionalidades
-- Cards de três músicas e artistas **fictícios**
+- Cards de três músicas e artistas 
 - Busca por título, artista ou gênero
 - Carrossel de destaques com botões
 - Alternância de modo claro/escuro
@@ -16,7 +16,7 @@ Abra `index.html` em um navegador. Clique em `Login` para acessar a tela demonst
 - Layout adaptável a telas pequenas
 
 ## Limitações e próximos passos
-Este é um protótipo inicial, não um site publicado. Os conteúdos são fictícios, o formulário não envia mensagens e o login não autentica usuários. Falta validar acessibilidade WCAG com testes, adicionar matérias reais com fontes, testar navegadores e publicar o site.
+Este é um protótipo inicial, não um site publicado. O formulário não envia mensagens e o login não autentica usuários. Falta validar acessibilidade WCAG com testes, adicionar matérias reais com fontes, testar navegadores e publicar o site.
 
 ## Organização
 - `index.html`: página inicial
@@ -27,8 +27,3 @@ Este é um protótipo inicial, não um site publicado. Os conteúdos são fictí
 ## Paleta
 `#171717` carvão, `#242321` cards, `#F2EBDD` creme, `#C65338` terracota, `#D3AD68` dourado.
 
-## Como editar com segurança
-Abra a **pasta extraída** no Visual Studio Code (Arquivo > Abrir Pasta).
-O arquivo `script.js` é código-fonte de texto, não um programa para abrir com dois cliques.
-O navegador carrega o JavaScript automaticamente quando você abre `index.html`.
-Se o Windows ou o antivírus exibir um alerta, não desative a proteção: confira a origem do arquivo e analise-o antes de prosseguir.

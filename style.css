@@ -151,5 +151,228 @@ main section {
     margin: 0 auto 3rem;
 }
 
+/* Estilização do carrossel de músicas */
 
+.destaques {
+    max-width: 65rem;
+    margin: 2rem auto;
+}
 
+.carousel-inner {
+    border-radius: 1rem;
+    background-color: #171717;
+}
+
+.carousel-item img {
+    height: 25rem;
+    object-fit: contain;
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.85);
+    border-radius: 0.5rem;
+    padding: 0.75rem;
+    color: #F2EBDD;
+}
+
+.carousel-caption h3 {
+    font-family: Georgia, serif;
+}
+
+.botao-carrossel {
+    margin-top: 1rem;
+    background-color: #B94730;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 18rem;
+    }
+}
+
+/* Seção de músicas */
+
+#musicas {
+    max-width: 65rem;
+    margin: 3rem auto;
+    padding: 1rem;
+}
+
+/* Barra de pesquisa */
+
+.pesquisa {
+    margin-bottom: 2rem;
+}
+
+.pesquisa label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.pesquisa input {
+    width: 100%;
+    padding: 0.8rem;
+    font-size: 1rem;
+    border: 1px solid #777;
+    border-radius: 0.5rem;
+}
+
+/* Organização dos cards */
+
+.lista-musicas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.card-musica {
+    background-color: white;
+    color: #171717;
+    border: 1px solid #777;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.card-musica img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.conteudo-card {
+    padding: 1.2rem;
+}
+
+.conteudo-card h3 {
+    font-family: Georgia, serif;
+}
+
+.botao-musica {
+    display: inline-block;
+    background-color: #B94730;
+    color: white;
+    padding: 0.7rem 1.2rem;
+    border-radius: 0.5rem;
+    text-decoration: none;
+}
+
+.botao-musica:hover {
+    background-color: #963A27;
+    color: white;
+}
+
+/* Modo escuro */
+
+body.escuro .card-musica {
+    background-color: #242321;
+    color: #F2EBDD;
+}
+
+body.escuro .pesquisa input {
+    background-color: #242321;
+    color: #F2EBDD;
+}
+
+body.escuro .pesquisa input::placeholder {
+    color: #BDBDBD;
+}
+
+/* Responsividade nos cards */
+
+@media (max-width: 768px) {
+    .lista-musicas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .lista-musicas {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Sobre e contato */
+
+#sobre,
+#contato {
+    max-width: 65rem;
+    margin: 3rem auto;
+    padding: 1rem;
+}
+
+#sobre p,
+#contato p {
+    line-height: 1.8;
+}
+
+/* Formulário de contato */
+
+#formulario-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    max-width: 35rem;
+    margin: 2rem auto;
+}
+
+#formulario-contato input,
+#formulario-contato textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #777;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+}
+
+#formulario-contato textarea {
+    resize: vertical;
+}
+
+#formulario-contato button {
+    border: none;
+    cursor: pointer;
+}
+
+/* Formulário no modo escuro */
+
+body.escuro #formulario-contato input,
+body.escuro #formulario-contato textarea {
+    background-color: #242321;
+    color: #F2EBDD;
+}
+
+/* Rodapé */
+
+.rodape {
+    background-color: #171717;
+    color: #F2EBDD;
+    text-align: center;
+    padding: 3rem 1rem;
+    margin-top: 3rem;
+}
+
+.rodape h2 {
+    font-family: Georgia, serif;
+    border: none;
+    padding: 0;
+    color: #D3AD68;
+}
+
+.rodape nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.rodape a {
+    color: #F2EBDD;
+    text-decoration: none;
+}
+
+.rodape a:hover {
+    color: #D3AD68;
+    text-decoration: underline;
+}

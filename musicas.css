@@ -1,0 +1,215 @@
+/* Paletas individuais */
+
+.tema-planos {
+    --fundo: #25221D;
+    --superficie: #393229;
+    --texto: #EEE3CE;
+    --destaque: #C4A574;
+}
+
+.tema-samurai {
+    --fundo: #183D30;
+    --superficie: #284B3D;
+    --texto: #F2EBDD;
+    --destaque: #DCC88D;
+}
+
+.tema-time {
+    --fundo: #121212;
+    --superficie: #242424;
+    --texto: #F2F2F2;
+    --destaque: #E2C06D;
+}
+
+/* Configurações gerais */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--fundo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
+
+a {
+    color: var(--destaque);
+}
+
+/* Cabeçalho */
+
+.cabecalho-musica {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 5%;
+    background-color: var(--superficie);
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.voltar {
+    text-decoration: none;
+}
+
+/* Conteúdo principal */
+
+main {
+    max-width: 65rem;
+    margin: auto;
+    padding: 2rem;
+}
+
+/* Apresentação da música */
+
+.apresentacao {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.apresentacao img {
+    width: 40%;
+    border-radius: 1rem;
+}
+
+.informacoes h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+.informacoes h2 {
+    color: var(--destaque);
+    font-size: 1.4rem;
+}
+
+.album {
+    color: var(--destaque);
+}
+
+/* Botão para ouvir */
+
+.botao-ouvir {
+    display: inline-block;
+    padding: 0.8rem 1.2rem;
+    background-color: var(--destaque);
+    color: var(--fundo);
+    border-radius: 0.5rem;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.botao-ouvir:hover {
+    opacity: 0.9;
+}
+
+/* Seções de conteúdo */
+
+.secao-musica {
+    margin-bottom: 3rem;
+}
+
+.secao-musica h2 {
+    color: var(--destaque);
+    border-bottom: 1px solid var(--destaque);
+    padding-bottom: 0.5rem;
+}
+
+/* Cards de curiosidades */
+
+.curiosidades {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.card-curiosidade {
+    background-color: var(--superficie);
+    padding: 1.5rem;
+    border-radius: 0.8rem;
+}
+
+.card-curiosidade h3 {
+    color: var(--destaque);
+}
+
+/* Rodapé */
+
+footer {
+    background-color: var(--superficie);
+    text-align: center;
+    padding: 1rem;
+}
+
+/* Acessibilidade */
+
+a:focus-visible {
+    outline: 3px solid var(--destaque);
+    outline-offset: 4px;
+}
+
+/* Responsividade */
+
+@media (max-width: 768px) {
+
+    .apresentacao {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .apresentacao img {
+        width: 100%;
+        max-width: 20rem;
+    }
+
+    .curiosidades {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 1rem;
+    }
+}
+
+/* Paletas no modo claro */
+
+.tema-planos.claro {
+    --fundo: #EEE3CE;
+    --superficie: #DFD0B5;
+    --texto: #25221D;
+    --destaque: #654B2D;
+}
+
+.tema-samurai.claro {
+    --fundo: #F2EBDD;
+    --superficie: #DCE5D8;
+    --texto: #183D30;
+    --destaque: #365C43;
+}
+
+.tema-time.claro {
+    --fundo: #F2F2F2;
+    --superficie: #E0E0E0;
+    --texto: #121212;
+    --destaque: #72551A;
+}
+
+/* Ajuste do cabeçalho */
+
+.cabecalho-musica {
+    flex-wrap: wrap;
+    gap: 1rem;
+}

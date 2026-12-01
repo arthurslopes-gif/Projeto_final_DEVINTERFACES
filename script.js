@@ -1,13 +1,6 @@
 const botaoTema = document.getElementById("botao-tema");
 
-// Recupera a preferência salva
-const temaSalvo = localStorage.getItem("tema");
-
-if (temaSalvo === "escuro") {
-    document.body.classList.add("escuro");
-}
-
-// Atualiza o texto do botão
+// Atualizar o texto do botão
 function atualizarBotaoTema() {
     const modoEscuro = document.body.classList.contains("escuro");
 
@@ -18,7 +11,7 @@ function atualizarBotaoTema() {
 
 atualizarBotaoTema();
 
-// Alterna e salva o tema
+// Alternar e salvar o tema
 botaoTema.addEventListener("click", function() {
     document.body.classList.toggle("escuro");
 
@@ -29,34 +22,76 @@ botaoTema.addEventListener("click", function() {
     atualizarBotaoTema();
 });
 
+// Controle de pausa do carrossel
 
-const botaoFonte = document.getElementById("aumentar-fonte");
+const carrossel = bootstrap.Carousel.getOrCreateInstance(
+    document.getElementById("carrosselMusicas")
+);
 
-// Recupera a preferência salva
-const fonteSalva = localStorage.getItem("fonte-grande");
+const botaoPausa = document.getElementById("pausar-carrossel");
 
-if (fonteSalva === "sim") {
-    document.documentElement.classList.add("fonte-grande");
-}
+let pausado = false;
 
-function atualizarBotaoFonte() {
-    const fonteGrande = document.documentElement.classList.contains("fonte-grande");
+botaoPausa.addEventListener("click", function() {
+    if (pausado) {
+        carrossel.cycle();
+        botaoPausa.textContent = "Pausar carrossel";
+    } else {
+        carrossel.pause();
+        botaoPausa.textContent = "Reproduzir carrossel";
+    }
 
-    botaoFonte.textContent = fonteGrande ? "A-" : "A+";
-    botaoFonte.setAttribute("aria-pressed", String(fonteGrande));
-}
-
-atualizarBotaoFonte();
-
-botaoFonte.addEventListener("click", function() {
-    document.documentElement.classList.toggle("fonte-grande");
-
-    const fonteGrande = document.documentElement.classList.contains("fonte-grande");
-
-    localStorage.setItem("fonte-grande", fonteGrande ? "sim" : "nao");
-
-    atualizarBotaoFonte();
+    pausado = !pausado;
 });
 
+// Barra de pesquisa das músicas 
 
+const campoPesquisa = document.getElementById("campo-pesquisa");
+const cardsMusicas = document.querySelectorAll(".card-musica");
+const mensagemPesquisa = document.getElementById("mensagem-pesquisa");
 
+campoPesquisa.addEventListener("input", function() {
+
+    const pesquisa = campoPesquisa.value.toLowerCase().trim();
+
+    let encontrados = 0;
+
+    cardsMusicas.forEach(function(card) {
+
+        const texto = card.textContent.toLowerCase();
+
+        if (texto.includes(pesquisa)) {
+            card.style.display = "";
+            encontrados++;
+        } else {
+            card.style.display = "none";
+        }
+
+    });
+
+    if (encontrados === 0) {
+        mensagemPesquisa.textContent = "Nenhuma música encontrada.";
+    } else {
+        mensagemPesquisa.textContent = "";
+    }
+
+});
+
+// Formulário de contato
+
+const formularioContato =
+    document.getElementById("formulario-contato");
+
+const statusContato =
+    document.getElementById("status-contato");
+
+formularioContato.addEventListener("submit", function(evento) {
+
+    evento.preventDefault();
+
+    statusContato.textContent =
+        "Demonstração concluída! Nenhuma mensagem foi enviada.";
+
+    formularioContato.reset();
+
+});
